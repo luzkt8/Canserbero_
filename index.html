@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#dceeff">
+  <title>Y2K DREAM OS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">✧</div>
+  <div class="sparkle sparkle-three">✦</div>
+  <header class="topbar glass">
+    <a class="brand" href="#" aria-label="Y2K Dream OS home">MY DIGITAL SPACE <span>✧</span></a>
+    <nav><a href="#home">HOME</a><a href="#apps">FAVORITES</a><a href="#about">ABOUT</a></nav>
+    <div class="top-right"><span id="dateLabel">WEDNESDAY</span><span class="tiny-heart">♡</span></div>
+  </header>
+
+  <main id="home">
+    <section class="hero glass">
+      <div class="hero-copy">
+        <p class="eyebrow">✧ YOUR LITTLE DIGITAL UNIVERSE ✧</p>
+        <h1>WELCOME TO<br><span>MY WORLD</span></h1>
+        <p class="intro">A dreamy little place for music, memories, games and everything you love.</p>
+        <button class="chrome-button" id="surpriseButton">SURPRISE ME <span>✦</span></button>
+        <p class="status" id="statusMessage">Make yourself at home ♡</p>
+      </div>
+      <div class="hero-art" aria-label="Decorative blue star illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="big-star">✧</div><div class="mini-star s1">✦</div>
+        <div class="mini-star s2">✧</div><div class="mini-star s3">✦</div>
+        <div class="floating-note">♡<br><small>dream<br>in blue</small></div>
+      </div>
+      <div class="hero-bottom">EST. IN MY OWN LITTLE UNIVERSE <span>♡</span> MADE WITH LOVE</div>
+    </section>
+
+    <section class="apps-section" id="apps">
+      <div class="section-heading"><div><p class="eyebrow">OPEN YOUR FAVORITES</p><h2>YOUR DREAM DESKTOP</h2></div><span class="heading-star">✧</span></div>
+      <div class="app-grid">
+        <button class="app-card" data-app="music"><span class="app-icon music-icon">♫</span><b>MUSIC PLAYER</b><small>your favorite sounds</small></button>
+        <button class="app-card" data-app="browser"><span class="app-icon browser-icon">◎</span><b>BROWSER</b><small>explore the web</small></button>
+        <button class="app-card" data-app="games"><span class="app-icon games-icon">♡</span><b>VIDEO GAMES</b><small>take a little break</small></button>
+        <button class="app-card" data-app="calendar"><span class="app-icon calendar-icon">▦</span><b>CALENDAR</b><small>your plans & dates</small></button>
+        <button class="app-card" data-app="gallery"><span class="app-icon gallery-icon">▧</span><b>GALLERY</b><small>save your memories</small></button>
+      </div>
+    </section>
+
+    <section class="about glass" id="about">
+      <div><p class="eyebrow">A SPACE THAT IS ALL YOURS</p><h2>STAY A LITTLE<br><span>IN DREAMLAND</span></h2></div>
+      <p>Welcome to Y2K DREAM OS — a personal desktop made for your favorite things. Open an app, explore, and make this space yours.</p>
+      <span class="about-star">✧</span>
+    </section>
+  </main>
+
+  <footer>MY DIGITAL SPACE <span>✦</span> Y2K DREAM OS <span>✦</span> 2026</footer>
+
+  <div class="dock glass" aria-label="Application dock">
+    <button data-app="music" title="Music Player">♫</button><button data-app="browser" title="Browser">◎</button>
+    <button data-app="games" title="Video Games">♡</button><button data-app="calendar" title="Calendar">▦</button>
+    <button data-app="gallery" title="Gallery">▧</button>
+  </div>
+
+  <div class="window-backdrop" id="windowBackdrop"></div>
+  <section class="app-window glass" id="appWindow" aria-modal="true" role="dialog" aria-labelledby="windowTitle">
+    <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><strong id="windowTitle">APP</strong><button id="closeWindow" aria-label="Close window">×</button></div>
+    <div class="window-content" id="windowContent"></div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
